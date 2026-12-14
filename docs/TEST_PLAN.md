@@ -1,0 +1,2 @@
+# Verification
+Run npm test for an isolated in-memory server. With BROWSER_TEST=1 also run the built UI in Edge. See TRACEABILITY.md for chapter coverage. Release requires tests for every pending scenario plus session timeouts, TOTP replay prevention, cross-tenant jobs, corrupted requests, independent DB policy checks, duplicate payment retries, last unit races, bed conflicts, backup restoration and browser compatibility. Measure p95 on 50 concurrent clients with the planned 1,000 patients and 90 days of activity. No load or recovery claim yet.

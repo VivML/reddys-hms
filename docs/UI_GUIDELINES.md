@@ -1,0 +1,2 @@
+# Workspace
+Use the navy shell, teal primary controls, readable status text and responsive cards. Use native labeled inputs, required markers and keyboard navigation. Confirm transitions in a dialog. Escape closes and Ctrl+K focuses patient search. Preserve record identity, show paise amounts as rupees and never present fictional flags as medical advice. Verify desktop, 768px and 360px layouts, keyboard focus, print pagination and long values before release.

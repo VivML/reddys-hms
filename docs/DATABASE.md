@@ -1,0 +1,4 @@
+# Storage
+tenants(code) provides the hospital lock. staff(h,email) holds Argon2 hashes, role, branch, activation and TOTP secret. sessions(sid) holds a token digest, hospital, staff email, absolute expiry, last seen and pending enrollment. events(seq) holds hospital, branch, actor, action, timestamp and JSONB changed record versions. Events replay by sequence. The latest version of each ID forms current state. The role has select and insert permissions on events. Application checks constrain record transitions. There is no independent relational constraint on event payloads.
+
+Rebuild relational tables from the stream in a staging database before migration. Validate patient references, charge totals, stock balances, tenant isolation and last seen version against replay. Keep source history intact. No migration to real clinical data is supported.

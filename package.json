@@ -1,0 +1,42 @@
+{
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "@nestjs/common": "^11.2.12",
+    "@nestjs/core": "^11.2.12",
+    "@nestjs/platform-express": "^11.2.12",
+    "@node-rs/argon2": "^2.2.2",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "exceljs": "^4.4.0",
+    "lucide-react": "^1.91.0",
+    "otpauth": "^9.6.0",
+    "pg": "^8.23.1",
+    "playwright": "^1.66.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  },
+  "type": "module",
+  "scripts": {
+    "check": "tsc",
+    "build": "vite build apps/web --outDir ../../dist --emptyOutDir && node apps/api/build-template.mjs",
+    "start": "tsx apps/api/server.ts",
+    "test": "node --import tsx tests/showcase.mjs && node tests/smoke.mjs",
+    "showcase": "node --import tsx apps/api/server.ts --showcase",
+    "showcase:stop": "node --import tsx apps/api/stop.ts",
+    "test:ui": "node --import tsx tests/ui.mjs"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.2"
+  }
+}
+

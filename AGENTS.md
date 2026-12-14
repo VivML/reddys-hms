@@ -1,0 +1,2 @@
+# HMS engineering rules
+Read docs/SRS.md, docs/SECURITY.md, docs/BUSINESS_RULES.md and docs/PROGRESS.md before changes. Use synthetic data only. Scope every operation to authenticated hospital, authorized branch and action. Keep clinical and financial history immutable. Store INR as integer paise. Require transactional updates, retries safe against duplicate submissions and audit changes. Test negative cases as well as happy paths. Run npm run check, npm test and npm run build. Update traceability and progress with verified results. Never commit secrets or patient uploads.

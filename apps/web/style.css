@@ -1,0 +1,419 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  font:
+    14px system-ui,
+    sans-serif;
+  color: #172e44;
+  background: #f4f7fa;
+}
+button,
+input,
+select {
+  font: inherit;
+  border-radius: 8px;
+  padding: 10px 13px;
+  border: 1px solid #dbe4eb;
+  background: white;
+  color: inherit;
+  max-width: 100%;
+}
+button {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  border: none;
+  color: white;
+  background: #067f77;
+  font-weight: 600;
+}
+button:hover {
+  filter: brightness(0.92);
+}
+button:disabled {
+  opacity: 0.6;
+}
+svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+h1,
+h2,
+h3 {
+  margin: 0;
+  letter-spacing: -0.035em;
+}
+h1 {
+  font-size: 27px;
+  margin-top: 4px;
+}
+h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+h2 svg {
+  width: 32px;
+  height: 32px;
+  color: #49c9b5;
+}
+h3 {
+  font-size: 17px;
+}
+p,
+small {
+  color: #62758a;
+}
+small {
+  font-size: 13px;
+}
+strong {
+  display: block;
+  color: #ba3742;
+  margin: 8px 0;
+}
+.login,
+.overlay {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: #102b40;
+}
+.login form {
+  width: min(430px, 92vw);
+  padding: 36px;
+}
+.login h2 {
+  color: #077a72;
+  margin-bottom: 36px;
+}
+.login button {
+  width: 100%;
+}
+label {
+  display: grid;
+  gap: 7px;
+  margin: 15px 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+input,
+select {
+  font-weight: 400;
+  min-width: 0;
+}
+form,
+section,
+.cards button {
+  background: white;
+  border: 1px solid #e2e8ee;
+  border-radius: 15px;
+  padding: 22px;
+  min-width: 0;
+}
+aside {
+  background: #112c41;
+  color: white;
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: 207px;
+  padding: 20px 14px;
+  overflow: auto;
+  z-index: 3;
+}
+aside h2 {
+  padding-left: 11px;
+  font-size: 24px;
+}
+aside small {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  margin: 24px 12px 9px;
+  color: #99b5cb;
+}
+aside button {
+  width: 100%;
+  justify-content: flex-start;
+  background: none;
+  color: #ccdae6;
+  font-weight: 500;
+  gap: 12px;
+  margin: 1px 0;
+}
+aside button:hover,
+.selected {
+  background: #215260;
+  color: white;
+}
+.selected svg {
+  color: #70e0ce;
+}
+.app main {
+  margin-left: 207px;
+}
+header,
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+header {
+  background: white;
+  border-bottom: 1px solid #dde6ef;
+  padding: 12px 3%;
+}
+header select,
+header button,
+.link {
+  background: #f1f6f8;
+  color: #275568;
+  padding: 8px 10px;
+}
+header select {
+  border: none;
+}
+.push {
+  flex: 1;
+}
+article {
+  max-width: 1510px;
+  padding: 28px 3%;
+  margin: auto;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 22px;
+}
+.cards button {
+  display: block;
+  text-align: left;
+  color: inherit;
+  padding: 17px;
+}
+.cards button > svg {
+  float: right;
+  color: #94a5b3;
+}
+.cards small {
+  display: block;
+  margin: 12px 0 4px;
+  font-weight: 500;
+}
+.cards b {
+  font-size: 25px;
+}
+.tint {
+  display: inline-flex;
+  padding: 9px;
+  background: #d9f6ee;
+  color: #007c66;
+  border-radius: 10px;
+}
+.c1 {
+  background: #e6f0ff;
+  color: #2968bd;
+}
+.c2 {
+  background: #f0eaff;
+  color: #7c54bf;
+}
+.c3 {
+  background: #fff0d6;
+  color: #a76a0d;
+}
+section {
+  margin-top: 18px;
+}
+.scroll {
+  overflow: auto;
+  margin-top: 17px;
+}
+table {
+  width: 100%;
+  text-align: left;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+td,
+th {
+  padding: 13px 10px;
+  white-space: nowrap;
+  border-bottom: 1px solid #eef2f6;
+  max-width: 280px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+td:last-child {
+  max-width: none;
+}
+th {
+  background: #f5f8fb;
+  color: #576f83;
+  cursor: pointer;
+  font-size: 12px;
+}
+.link {
+  color: #00796e;
+  background: none;
+  font-size: 13px;
+}
+.badge {
+  border-radius: 20px;
+  padding: 5px 9px;
+  background: #def6ef;
+  color: #086b60;
+  font-size: 12px;
+}
+.split,
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.chart {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  margin-top: 20px;
+  text-align: center;
+  font-size: 12px;
+  color: #667c90;
+}
+.chart i {
+  display: block;
+  background: #53b9ae;
+  border-radius: 5px;
+  width: 23px;
+  margin: 6px auto;
+}
+.empty {
+  text-align: center;
+  padding: 35px;
+}
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: #0a213c88;
+  z-index: 5;
+}
+.overlay form {
+  width: min(660px, 94vw);
+  max-height: 91dvh;
+  overflow: auto;
+}
+.grid {
+  gap: 0 14px;
+}
+.grid label {
+  margin: 10px 0;
+}
+.line {
+  display: grid;
+  grid-template-columns: 35% 1fr;
+  overflow-wrap: anywhere;
+  gap: 6px;
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+}
+form > button {
+  margin-top: 14px;
+}
+.mobile {
+  display: none;
+}
+@media (max-width: 970px) {
+  .cards {
+    grid-template-columns: 1fr 1fr;
+  }
+  .split {
+    display: block;
+  }
+  aside {
+    display: none;
+    top: 65px;
+  }
+  aside.show {
+    display: block;
+  }
+  .app main {
+    margin: 0;
+  }
+  .mobile {
+    display: flex;
+  }
+  header {
+    gap: 3px;
+  }
+  header button {
+    font-size: 12px;
+  }
+  section {
+    padding: 14px;
+  }
+}
+@media (max-width: 550px) {
+  .grid {
+    display: block;
+  }
+  .cards {
+    gap: 8px;
+  }
+  .cards button {
+    padding: 12px;
+  }
+  header > svg {
+    display: none;
+  }
+  h1 {
+    font-size: 24px;
+  }
+  .bar .push {
+    flex-basis: 100%;
+  }
+  .overlay .bar .push {
+    flex-basis: 0;
+  }
+  article {
+    padding-top: 18px;
+  }
+}
+@media print {
+  aside,
+  header,
+  button,
+  .bar input,
+  .app:has(.overlay) main {
+    display: none !important;
+  }
+  .app main {
+    margin: 0;
+  }
+  .overlay,
+  .overlay form,
+  .scroll {
+    display: block;
+    position: static;
+    overflow: visible;
+    max-height: none;
+    width: 100%;
+    background: white;
+    padding: 0;
+  }
+  td,
+  th {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  section {
+    break-inside: avoid;
+  }
+}

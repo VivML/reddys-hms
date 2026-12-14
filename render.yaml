@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: reddys-caresuite-demo
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run check && npm run build
+    startCommand: npm run showcase
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: DEMO_PASSWORD
+        sync: false
